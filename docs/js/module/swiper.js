@@ -304,6 +304,48 @@ export function initSwiper() {
           
         };
       }
+
+      if (slider.classList.contains('swiper-filtel-registry')) {
+
+        const swiperInstance = new Swiper(slider,
+          uniqueOptions = {
+            ...uniqueOptions,
+            init: false,
+            slidesPerView: "auto",
+            spaceBetween: 8,
+            //observer: true,
+            //observeParents: true,
+            // Добавляем centeredSlidesBounds чтобы по клику на слайд он смещался полностью в зону видимости
+            centeredSlidesBounds: true,
+            navigation: {
+              nextEl: slider.querySelector('.swiper-filtel-registry-btn.--next'),
+              prevEl: slider.querySelector('.swiper-filtel-registry-btn.--prev'),
+            },
+            on: {
+              init: function () {
+                swiperInstance.el.classList.remove('load');
+                const swiper = this;
+
+                swiper.slides.forEach((slide, index) => {
+                  slide.addEventListener('click', () => {
+                    // убираем активный класс у всех
+                    swiper.slides.forEach(s => s.classList.remove('active'));
+
+                    // добавляем активный текущему
+                    slide.classList.add('active');
+
+                    // прокручиваем к нему
+                    swiper.slideTo(index);
+                  });
+                });
+              },
+            },
+          }
+        );
+        
+        swiperInstance.init();
+        return;
+      }
       
 
       // Инициализируем слайдер с уникальными параметрами

@@ -439,6 +439,7 @@
     font-weight: 400;
     line-height: 150%;
     .svg {
+      margin-bottom: 0 !important;
       display: flex;
       color: var(--green, #00CB62);
       transition: color 0.4s ease-in-out;
@@ -468,6 +469,46 @@
     }
     @media (max-width: 1000px) {
       font-size: 16px;
+    }
+  }
+  &-open-hh {
+    padding: 5px 10px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    height: 60px;
+    border-radius: 10000px;
+    color: var(--black, #141414);
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 120%;
+    background-color: var(--gray-50, #F5F5F5);
+    @media (max-width: 1200px) {
+      font-size: 17px;
+      height: 52px;
+    }
+    @media (max-width: 1000px) {
+      font-size: 16px;
+    }
+    .svg {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      background-color: var(--green,#00CB62);
+      border-radius: 100%;
+      color: var(--white, #FFF);
+    }
+    @media (min-width: 1001px) {
+      &:focus-visible,&:hover {
+        background-color: var(--green-hover);
+        color: var(--white);
+      }
     }
   }
 }

@@ -87,3 +87,26 @@
     }
   }
 }
+
+.white-page {
+  .bx-breadcrumb {
+    &-back {
+      &__link {
+        .text {
+          color: var(--black, #141414);
+        }
+      }
+    }
+    &-item {
+      color: var(--black, #141414);
+      a {
+        @media (min-width: 1001px) {
+          &:focus-visible,
+          &:hover {
+            color: var(--green, #00cb62);
+          }
+        }
+      }
+    }
+  }
+}

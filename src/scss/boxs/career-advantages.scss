@@ -1,0 +1,124 @@
+.career-advantages {
+  &__content {
+    position: relative;
+  }
+  &__title-box {
+    position: absolute;
+    left: 0;
+    bottom: calc(312px + 36px);
+    @media (max-width: 1300px) {
+      bottom: calc(288px + 28px);
+    }
+    @media (max-width: 1000px) {
+      position: static;
+      margin-bottom: 28px;
+    }
+  }
+  &__list {
+    min-height: 300px;
+    display: grid;
+    grid-template-columns: 538fr 262fr 126fr 388fr;
+    gap: 24px;
+    @media (max-width: 1300px) {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    @media (max-width: 1000px) {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      width: 350px;
+      max-width: 100%;
+      margin: 0 auto;
+    }
+    li:first-child {
+      grid-column: 1;
+      @media (max-width: 1300px) {
+        grid-column: 1;
+      }
+      .card-career-advantages {
+        background-image: url('../img/card-career-advantages/bg1.svg');
+        @media (max-width: 1300px) {
+          background-image: url('../img/card-career-advantages/bg1-1300.svg');
+        }
+        @media (max-width: 1000px) {
+          background-image: url('../img/card-career-advantages/bg1-1000.svg');
+        }
+      }
+    }
+    li:nth-child(2) {
+      grid-column: 2 / 4;
+      @media (max-width: 1300px) {
+        grid-column: 2;
+      }
+      .card-career-advantages {
+        background-image: url('../img/card-career-advantages/bg2.svg');
+        @media (max-width: 1300px) {
+          background-image: url('../img/card-career-advantages/bg2-1300.svg');
+        }
+        @media (max-width: 1000px) {
+          background-image: url('../img/card-career-advantages/bg2-1000.svg');
+        }
+      }
+    }
+    li:nth-child(3) {
+      grid-column: 4;
+      @media (max-width: 1300px) {
+        grid-column: 3;
+      }
+      .card-career-advantages {
+        height: 572px;
+        background-image: url('../img/card-career-advantages/bg3.svg');
+        @media (max-width: 1300px) {
+          height: 450px;
+          background-image: url('../img/card-career-advantages/bg3-1300.svg');
+        }
+        @media (max-width: 1000px) {
+          height: 272px;
+          @media (max-width: 1000px) {
+            background-image: url('../img/card-career-advantages/bg3-1000.svg');
+          }
+        }
+      }
+    }
+    li:nth-child(4) {
+      grid-column: 1 / 3;
+      @media (max-width: 1300px) {
+        grid-column: 1 / 3;
+      }
+      @media (max-width: 1000px) {
+        order: 5;
+      }
+      .card-career-advantages {
+        background-image: url('../img/card-career-advantages/bg4.svg');
+        @media (max-width: 1300px) {
+          background-image: url('../img/card-career-advantages/bg4-1300.svg');
+        }
+        @media (max-width: 1000px) {
+          background-image: url('../img/card-career-advantages/bg4-1000.svg');
+        }
+        &__desc {
+          max-width: 350px;
+        }
+      }
+    }
+    li:nth-child(5) {
+      grid-column: 3 / 5;
+      @media (max-width: 1300px) {
+        grid-column: 3 / 4;
+      }
+      @media (max-width: 1000px) {
+        order: 4;
+      }
+      .card-career-advantages {
+        background-image: url('../img/card-career-advantages/bg5.svg');
+        @media (max-width: 1300px) {
+          background-image: url('../img/card-career-advantages/bg5-1300.svg');
+        }
+        @media (max-width: 1000px) {
+          background-image: url('../img/card-career-advantages/bg5-1000.svg');
+        }
+      }
+    }
+  }
+}

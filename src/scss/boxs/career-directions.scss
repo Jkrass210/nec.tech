@@ -1,0 +1,32 @@
+.career-directions {
+  &__content {
+    .section-title {
+      margin-bottom: 32px;
+    }
+  }
+  &__list {
+    column-count: 2;
+    column-gap: 24px;
+    @media (max-width: 1200px) {
+      column-gap: 20px;
+    }
+    @media (max-width: 1000px) {
+      column-count: 1;
+    }
+    li {
+      margin-bottom: 20px;
+      @media (max-width: 1000px) {
+        margin-bottom: 12px;
+      }
+      &:nth-child(4n) {
+        margin-bottom: 0;
+        @media (max-width: 1000px) {
+          margin-bottom: 12px;
+        }
+      }
+      &:last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+  }
+}

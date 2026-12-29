@@ -1,0 +1,45 @@
+.card-career-hr {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  .desc {
+    color: var(--black, #141414);
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    @media (max-width: 1200px) {
+      font-size: 20px;
+    }
+    @media (max-width: 1000px) {
+      font-size: 18px;
+    }
+  }
+  .link {
+    color: var(--green, #00CB62);
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    @media (max-width: 1200px) {
+      font-size: 20px;
+    }
+    @media (max-width: 1000px) {
+      font-size: 18px;
+    }
+    &.mail {
+      text-decoration-line: underline;
+      text-decoration-style: solid;
+      text-decoration-skip-ink: none;
+      text-decoration-thickness: auto;
+      text-underline-offset: auto;
+      text-underline-position: from-font;
+    }
+    @media (min-width: 1001px) {
+      &:focus-visible,
+      &:hover {
+        color: var(--green-hover, #009E4A);
+      }
+    }
+  }
+}

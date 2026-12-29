@@ -51,6 +51,10 @@ body {
   font-weight: 400;
   line-height: 130%;
   background-color:  var(--black, #141414);
+  &.white-page {
+    background-color: var(--gray-50, #F5F5F5);
+    color: var(--black, #141414);
+  }
 }
 
 body:has(.board-main), body:has(.similar-solutions), body:has(.management-list), body:has(.feedback) {
@@ -171,6 +175,10 @@ picture {
   margin-top: 148px;
 }
 
+.mt-296 {
+  margin-top: 296px;
+}
+
 .mb-148 {
   margin-bottom: 148px;
 }
@@ -216,11 +224,17 @@ picture {
   .pb-234 {
     padding-bottom: 120px !important;
   }
+  .mt-296 {
+    margin-top: 267px;
+  }
 }
 
 @media (max-width: 1000px) {
   .container {
     padding: 0 16px;
+  }
+  .mt-296 {
+    margin-top: 108px;
   }
 }
 

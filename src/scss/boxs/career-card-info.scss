@@ -1,0 +1,40 @@
+.career-card-info {
+  &__content {
+    position: relative;
+    &::before {
+      content: '';
+      position: absolute;
+      z-index: -1;
+      inset: -213px 0 -148px 0;
+      background-image: url('../img/career-card-info/bg.svg');
+      background-repeat: no-repeat;
+      background-size: contain;
+      background-position: center;
+      @media (max-width: 1200px) {
+        inset: -104px 0 -120px 0;
+        background-image: url('../img/career-card-info/bg1200.svg');
+      }
+      @media (max-width: 1000px) {
+        display: none;
+      }
+    }
+  }
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    @media (max-width: 1200px) {
+      gap: 20px;
+    }
+    @media (max-width: 1000px) {
+      grid-template-columns: 1fr;
+      width: 450px;
+      max-width: 100%;
+      margin: 0 auto;
+      gap: 12px;
+    }
+    li {
+      height: auto;
+    }
+  }
+}

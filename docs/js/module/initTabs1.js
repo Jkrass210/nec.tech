@@ -1,35 +1,54 @@
-export function initTabs1() {
-  const tabs = document.querySelectorAll('.js-tabs-1');
+// Индекс кнопки внутри её линии переключателей
+function getBtnIndex(btn) {
+  const line = btn.closest('.js-tabs-1-line-btn') || btn.closest('.js-tabs-1');
+  if (!line) return -1;
+  return Array.from(line.querySelectorAll('.js-tabs-1-btn')).indexOf(btn);
+}
 
-  // Проверка наличия табов
-  if (!tabs.length) return;
+// Активация таба по индексу с синхронизацией всех линий кнопок
+function setActive(tab, index) {
+  const lines = tab.querySelectorAll('.js-tabs-1-line-btn');
+  const btnLines = lines.length
+    ? Array.from(lines).map(line => line.querySelectorAll('.js-tabs-1-btn'))
+    : [tab.querySelectorAll('.js-tabs-1-btn')];
+  const boxes = tab.querySelectorAll('.js-tabs-1-box');
 
-  tabs.forEach(tab => {
-    const btns = tab.querySelectorAll('.js-tabs-1-btn');
-    const boxes = tab.querySelectorAll('.js-tabs-1-box');
-
-    // Проверка структуры
-    if (!btns.length || !boxes.length) return;
-    if (btns.length !== boxes.length) return;
-
-    // Функция очистки активных классов
-    const clearActive = () => {
-      btns.forEach(btn => btn.classList.remove('active'));
-      boxes.forEach(box => box.classList.remove('active'));
-    };
-
-    // Назначаем обработчики
-    btns.forEach((btn, index) => {
-      btn.addEventListener('click', () => {
-        clearActive();
-        btn.classList.add('active');
-        boxes[index].classList.add('active');
-      });
-    });
-
-    // Активируем первый таб при загрузке
-    clearActive();
-    btns[0].classList.add('active');
-    boxes[0].classList.add('active');
+  btnLines.forEach(btns => {
+    btns.forEach((btn, i) => btn.classList.toggle('active', i === index));
   });
+  boxes.forEach((box, i) => box.classList.toggle('active', i === index));
+}
+
+// Выставляем активный таб: сохраняем текущий активный бокс, иначе первый
+function syncInitialActive(tab) {
+  const boxes = tab.querySelectorAll('.js-tabs-1-box');
+  if (!boxes.length) return;
+
+  const activeIndex = Array.from(boxes).findIndex(box => box.classList.contains('active'));
+  setActive(tab, activeIndex >= 0 ? activeIndex : 0);
+}
+
+export function initTabs1() {
+  // Делегирование навешиваем один раз на document — переживает любые
+  // AJAX-замены разметки и не плодит дубли обработчиков при повторных вызовах
+  if (!initTabs1._bound) {
+    initTabs1._bound = true;
+
+    document.addEventListener('click', event => {
+      const btn = event.target.closest('.js-tabs-1-btn');
+      if (!btn) return;
+
+      const tab = btn.closest('.js-tabs-1');
+      if (!tab) return;
+
+      const index = getBtnIndex(btn);
+      if (index < 0) return;
+
+      event.preventDefault();
+      setActive(tab, index);
+    });
+  }
+
+  // Инициализируем активное состояние для всех имеющихся табов
+  document.querySelectorAll('.js-tabs-1').forEach(syncInitialActive);
 }

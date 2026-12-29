@@ -14,6 +14,7 @@ import { initDropDownFilter1 } from './module/initDropDownFilter1.js';
 import { initHiddenInfo } from './module/initHiddenInfo.js';
 import { initLazyVideo } from './module/initLazyVideo.js';
 import { initFormValidation } from './module/initFormValidation.js';
+import { initTableScroll } from './module/initTableScroll.js';
 
 testWebP(function (support) {
   if (support == true) {
@@ -24,13 +25,11 @@ testWebP(function (support) {
   }
 });
 
-if (document.querySelectorAll('.drop-down-type-1').length) {
-  (function () {
-    document.addEventListener('DOMContentLoaded', () => {
-      dropdownType1();
-    });
-  })();
-}
+(function () {
+  document.addEventListener('DOMContentLoaded', () => {
+    dropdownType1();
+  });
+})();
 
 if (document.querySelectorAll('.js-menu').length) {
   (function () {
@@ -72,13 +71,11 @@ if (document.querySelectorAll('.js-scroll-wrapper').length) {
   })();
 }
 
-if (document.querySelectorAll('.js-tabs-1').length) {
-  (function () {
-    document.addEventListener('DOMContentLoaded', () => {
-      initTabs1();
-    });
-  })();
-}
+(function () {
+  document.addEventListener('DOMContentLoaded', () => {
+    initTabs1();
+  });
+})();
 
 if (document.querySelectorAll('.js-tabs-3').length) {
   (function () {
@@ -136,6 +133,14 @@ if (document.querySelectorAll('.js-form').length) {
   (function () {
     document.addEventListener('DOMContentLoaded', () => {
       initFormValidation();
+    });
+  })();
+}
+
+if (document.querySelectorAll('.js-box-table').length) {
+  (function () {
+    document.addEventListener('DOMContentLoaded', () => {
+      initTableScroll();
     });
   })();
 }

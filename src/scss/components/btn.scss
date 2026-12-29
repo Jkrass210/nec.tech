@@ -99,4 +99,32 @@
       font-size: 16px;
     }
   }
+  &-filter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 23px;
+    height: 52px;
+    border-radius: 16px;
+    color: var(--white, #FFF);
+    font-size: 17px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 141.176%;
+    background-color: var(--gray-500, #232323);
+    transition: background-color 0.4s ease-in-out;
+    @media (min-width: 1001px) {
+      &:focus-visible,&:hover {
+        background-color: var(--black-light, #191919);
+      }
+    }
+    @media (max-width: 1200px) {
+      height: 48px;
+      font-size: 16px;
+      padding: 5px 25px;
+    }
+    &.active {
+      background-color: var(--black-light, #191919);
+    }
+  }
 }

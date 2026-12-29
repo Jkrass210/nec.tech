@@ -1,0 +1,71 @@
+.detail-news {
+  &__content {
+    position: relative;
+    @media (max-width: 1200px) {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    @media (max-width: 1000px) {
+      gap: 24px;
+    }
+  }
+  &__img {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 540px;
+    height: 368px;
+    max-height: 368px;
+    min-height: 368px;
+    border-radius: 28px;
+    overflow: hidden;
+    @media (max-width: 1200px) {
+      position: static;
+      width: 976px;
+      max-width: 100%;
+      height: 620px;
+      max-height: 620px;
+      min-height: 620px;
+      margin: 0 auto;
+    }
+    @media (max-width: 1000px) {
+      width: 328px;
+      height: 232px;
+      max-height: 232px;
+      min-height: 232px;
+    }
+    img {
+      pointer-events: none;
+      width: 100%;
+      height: 368px;
+      max-height: 368px;
+      min-height: 368px;
+      object-fit: cover;
+      @media (max-width: 1200px) {
+        height: 620px;
+        max-height: 620px;
+        min-height: 620px;
+      }
+      @media (max-width: 1000px) {
+        height: 232px;
+        max-height: 232px;
+        min-height: 232px;
+      }
+    }
+  }
+  &__text {
+    .box-for-img {
+      float: right;
+      width: 540px;
+      height: 368px;
+      max-height: 368px;
+      min-height: 368px;
+      margin-left: 32px;
+      margin-bottom: 32px !important;
+      @media (max-width: 1200px) {
+        display: none;
+      }
+    }
+  }
+}

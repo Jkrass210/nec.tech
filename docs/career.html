@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Карьера</title>
+  <link href="css/normalize.min.css?_v=20261214210333" rel="stylesheet">
+  <link href="css/swiper-bundle.min.css?_v=20261214210333" rel="stylesheet">
+  <link href="css/style.css?_v=20261214210333" rel="stylesheet">
+
+  <script>
+    window.addEventListener('load', function () {
+      document.body.classList.remove('loading');
+      document.getElementById('preloader').style.display = 'none';
+    });
+  </script>
+
+  <script src="https://api-maps.yandex.ru/2.1/?apikey=93db7d8d-d126-4f79-9f10-621804bddd7f&lang=ru_RU&_v=20261214210333"></script>
+  
+  <script src="js/jquery-3.7.1.min.js?_v=20261214210333" defer></script>
+  <script src="js/jquery.validate.min.js?_v=20261214210333" defer></script>
+  <script src="js/jquery.inputmask.min.js?_v=20261214210333" defer></script>
+  <script src="js/swiper-bundle.min.js?_v=20261214210333" defer></script>
+  <script src="js/fslightbox.js?_v=20261214210333" defer></script>
+  <script type="module" src="js/main.js?_v=20261214210333"></script>
+</head>
+
+
+<body class="white-page">
+  <div id="preloader">
+  <div class="loader"></div>
+</div>
+  <header class="header">
+  <div class="container">
+    <div class="header__line">
+      <div class="header__box-logo">
+        <a href="/" class="logo">
+  <img src="img/logo/logo.svg" alt="logo">
+</a>
+        <a href="/" class="logo dark">
+  <img src="img/logo/logo-dark.svg" alt="logo">
+</a>
+      </div>
+      <div class="header__box-nav js-menu">
+        <button class="header__nav-close btn-reset js-close">
+          <svg width="13" height="13" viewBox="0 0 13 13" fill="none">
+            <use xlink:href="img/sprite.svg#close"></use>
+          </svg>
+        </button>
+        <nav class="header__nav">
+          <ul class="header__nav-list list-reset">
+            <li>
+              <div class="drop-down-type-1">
+                <div class="drop-down-type-1__trigger">
+                  <a href="#" class="drop-down-type-1__main-link">
+                    <span class="text">Компания</span>
+                  </a>
+                  <span class="drop-down-type-1__trigger-svg">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                      <use xlink:href="img/sprite.svg#dropDownType1"></use>
+                    </svg>
+                  </span>
+                  <button class="drop-down-type-1__btn btn-reset"></button>
+                </div>
+
+                <div class="drop-down-type-1__info">
+                  <ul class="drop-down-type-1__list list-reset">
+                    <li>
+                      <a href="#" class="drop-down-type-1__link">Руководство</a>
+                    </li>
+                    <li>
+                      <a href="#" class="drop-down-type-1__link">Лицензии и акредитации</a>
+                    </li>
+                    <li>
+                      <a href="#" class="drop-down-type-1__link">РИД</a>
+                    </li>
+                    <li>
+                      <a href="#" class="drop-down-type-1__link">Отраслевые стандарты</a>
+                    </li>
+                    <li>
+                      <a href="#" class="drop-down-type-1__link">Реестр Российского ПО</a>
+                    </li>
+                    <li>
+                      <a href="#" class="drop-down-type-1__link">Партнеры</a>
+                    </li>
+                    <li>
+                      <a href="#" class="drop-down-type-1__link">Антикоррупционная политика</a>
+                    </li>
+                    <li>
+                      <a href="#" class="drop-down-type-1__link">Пользовательское соглашение</a>
+                    </li>
+                    <li>
+                      <a href="#" class="drop-down-type-1__link">Реквизиты</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="drop-down-type-1">
+                <div class="drop-down-type-1__trigger">
+                  <a href="#" class="drop-down-type-1__main-link">
+                    <span class="text">Разработки</span>
+                  </a>
+                  <span class="drop-down-type-1__trigger-svg">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                      <use xlink:href="img/sprite.svg#dropDownType1"></use>
+                    </svg>
+                  </span>
+                  <button class="drop-down-type-1__btn btn-reset"></button>
+                </div>
+
+                <div class="drop-down-type-1__info">
+                  <ul class="drop-down-type-1__list list-reset">
+                    <li>
+                      <a href="#" class="drop-down-type-1__link">sgsg sef</a>
+                    </li>
+                    <li>
+                      <a href="#" class="drop-down-type-1__link">123</a>
+                    </li>
+                    <li>
+                      <a href="#" class="drop-down-type-1__link">Отраслевые</a>
+                    </li>
+                    <li>
+                      <a href="#" class="drop-down-type-1__link">Реестр Российского</a>
+                    </li>
+                    <li>
+                      <a href="#" class="drop-down-type-1__link">Реквизиты</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <a href="#" class="link-nav">
+                <span class="text">Дизайн-центр</span>
+              </a>
+            </li>
+
+            <li>
+              <div class="drop-down-type-1">
+                <div class="drop-down-type-1__trigger">
+                  <a href="#" class="drop-down-type-1__main-link">
+                    <span class="text">Технологии</span>
+                  </a>
+                  <span class="drop-down-type-1__trigger-svg">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                      <use xlink:href="img/sprite.svg#dropDownType1"></use>
+                    </svg>
+                  </span>
+                  <button class="drop-down-type-1__btn btn-reset"></button>
+                </div>
+
+                <div class="drop-down-type-1__info">
+                  <ul class="drop-down-type-1__list list-reset">
+                    <li>
+                      <a href="#" class="drop-down-type-1__link">sgsg sef</a>
+                    </li>
+                    <li>
+                      <a href="#" class="drop-down-type-1__link">Реестр Российского</a>
+                    </li>
+                    <li>
+                      <a href="#" class="drop-down-type-1__link">Реквизиты</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <a href="#" class="link-nav">
+                <span class="text">Карьера</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="link-nav">
+                <span class="text">Пресс-центр</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="link-nav">
+                <span class="text">Контакты</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="header__box-group">
+        <a href="tel:+7 (812) 448-56-98" class="link-phone">
+          <span class="svg">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <use xlink:href="img/sprite.svg#linkPhone"></use>
+            </svg>
+          </span>
+          <span class="text">
+            +7 (812) 448-56-98
+          </span>
+        </a>
+
+        <button class="burger btn-reset js-burger">
+          <span class="text">Меню</span>
+          <span class="svg">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <use xlink:href="img/sprite.svg#burger"></use>
+            </svg>
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+  <main class="main">
+    <div class="bx-breadcrumb">
+      <div class="container">
+        <div class="bx-breadcrumb__list">
+          <div class="bx-breadcrumb-item">
+            <a href="/">
+              <span>Главная страница</span>
+            </a>
+          </div>
+          <div class="bx-breadcrumb-item">
+            <span>Карьера</span>
+          </div>
+        </div>
+        <div class="bx-breadcrumb-back">
+          <a href="#" class="bx-breadcrumb-back__link">
+            <span class="svg">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <use xlink:href="img/sprite.svg#breadBack"></use>
+              </svg>
+            </span>
+            <span class="text">
+              Вернуться назад
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-title">
+      <div class="container">
+        <div class="page-title__line">
+          <h1 class="page-title__text">
+            Карьера
+          </h1>
+        </div>
+      </div>
+    </div>
+
+    <section class="box-banner-video career-banner">
+      <div class="container">
+        <div class="box-banner-video__content career-banner__content">
+          <!-- для загруженного своего видео используем атрибут data-video-local для видео со стороннего ресурса data-video -->
+          <div class="box-banner-video__banner js-banner-video" data-video-local="video/video.mp4">
+            <!-- видео грузится когда блок на экране -->
+            <!-- <picture><source srcset="img/about-hero/1.webp" type="image/webp"><img src="img/about-hero/1.jpg" alt="img"></picture> если изображение -->
+          </div>
+          <div class="box-banner-video__desc">
+            <p>
+              Компания «НЭК.ТЕХ» осуществляет научно-исследовательскую, опытно-конструкторскую деятельность, разработку
+              программных решений, технических регламентов, нормативной документации государственного уровня в задачах
+              распределительного электросетевого комплекса и интернета вещей.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="career-card-info mt-148">
+      <div class="container">
+        <div class="career-card-info__content">
+          <ul class="career-card-info__list list-reset">
+            <li>
+              <article class="card-career-info">
+                <div class="card-career-info__top">
+                  <span class="number">120%</span>
+                </div>
+                <div class="card-career-info__bottom">
+                  <p class="card-career-info__decs">
+                    Среднегодовые темпы роста компании за последние три года
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-career-info">
+                <div class="card-career-info__top">
+                  <span class="number">10</span>
+                </div>
+                <div class="card-career-info__bottom">
+                  <p class="card-career-info__decs">
+                    Основных направлений разработки
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-career-info">
+                <div class="card-career-info__top">
+                  <span class="number">6</span>
+                </div>
+                <div class="card-career-info__bottom">
+                  <p class="card-career-info__decs">
+                    Офисов в 4 городах России: Санкт-Петербург, Москва, Иваново, Чебоксары
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-career-info">
+                <div class="card-career-info__top">
+                  <span class="number">5</span>
+                </div>
+                <div class="card-career-info__bottom">
+                  <p class="card-career-info__decs">
+                    Принятых при участии «НЭК.ТЕХ» стандартов РФ
+                  </p>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="career-advantages mt-148">
+      <div class="container">
+        <div class="career-advantages__content">
+          <div class="career-advantages__title-box">
+            <div class="section-title dark">
+              <h2 class="section-title__text">Наши <br> преимущества</h2>
+            </div>
+          </div>
+          <ul class="career-advantages__list list-reset">
+            <li>
+              <article class="card-career-advantages">
+                <div class="card-career-advantages__top">
+                  <h3 class="card-career-advantages__title">
+                    Стабильность и надёжность
+                  </h3>
+                </div>
+                <div class="card-career-advantages__bottom">
+                  <p class="card-career-advantages__desc">
+                    Устойчивая позиция Группы на рынке и безупречная деловая репутация гарантируют уверенность в завтрашнем дне
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-career-advantages">
+                <div class="card-career-advantages__top">
+                  <h3 class="card-career-advantages__title">
+                    Социальные <br> гарантии
+                  </h3>
+                </div>
+                <div class="card-career-advantages__bottom">
+                  <p class="card-career-advantages__desc">
+                    Предоставляем полный пакет социальных гарантий и льгот для своих сотрудников
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-career-advantages">
+                <div class="card-career-advantages__top">
+                  <h3 class="card-career-advantages__title">
+                    Достойная <br> заработная <br> плата
+                  </h3>
+                </div>
+                <div class="card-career-advantages__bottom">
+                  <p class="card-career-advantages__desc">
+                    Оцениваем вклад каждого сотрудника и предлагаем конкурентоспособную заработную плату
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-career-advantages">
+                <div class="card-career-advantages__top">
+                  <h3 class="card-career-advantages__title">
+                    Современные условия труда
+                  </h3>
+                </div>
+                <div class="card-career-advantages__bottom">
+                  <p class="card-career-advantages__desc">
+                    Обеспечиваем современные и комфортные условия труда для всех сотрудников
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-career-advantages">
+                <div class="card-career-advantages__top">
+                  <h3 class="card-career-advantages__title">
+                    Возможность реализации амбиций
+                  </h3>
+                </div>
+                <div class="card-career-advantages__bottom">
+                  <p class="card-career-advantages__desc">
+                    Вы получите все возможности для профессионального роста и реализации своего потенциала
+                  </p>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="career-description mt-148">
+      <div class="container">
+        <div class="career-description__content">
+          <p>
+            Работа у нас — это не только стабильный доход и уверенность в завтрашнем дне. Это возможность развиваться, реализовывать свои идеи и быть частью команды, которая меняет будущее энергетики.
+          </p>
+          <p>
+            Мы — лидеры в производстве интеллектуальных приборов учёта и разработчики решений, которые делают энергетику умной, надёжной и эффективной.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="career-directions mt-148">
+      <div class="container">
+        <div class="career-directions__content">
+          <div class="section-title dark">
+            <h2 class="section-title__text">Наши направления</h2>
+          </div>
+
+          <ul class="career-directions__list list-reset">
+            <li>
+              <article class="card-career-direction">
+                <div class="card-career-direction__desc">
+                  <p>
+                    Электронно-компонентная <br> база
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-career-direction">
+                <div class="card-career-direction__desc">
+                  <p>
+                    Проекты для интеллектуальных <br>систем учета
+                  </p>
+                  <span>(ИПУ, СКЗИ, ПО, Шлюзы, УСПД)</span>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-career-direction">
+                <div class="card-career-direction__desc">
+                  <p>
+                    Разработка решений для <br> электрозарядной инфранструктуры
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-career-direction">
+                <div class="card-career-direction__desc">
+                  <p>
+                    Цифровые двойники на <br> объектах энергетики
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-career-direction">
+                <div class="card-career-direction__desc">
+                  <p>
+                    Разработка силового <br> оборудования
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-career-direction">
+                <div class="card-career-direction__desc">
+                  <p>
+                    Разработка систем релейной <br> защиты и автоматики
+                  </p>
+                  <span>(РЗА, ПА и связи)</span>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-career-direction">
+                <div class="card-career-direction__desc">
+                  <p>
+                    Разработка АСУТП, ТМ <br> и систем мониторинга
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-career-direction">
+                <div class="card-career-direction__desc">
+                  <p>
+                    Другие проекты в контуре <br> группы «НЭК»
+                  </p>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="career-hr mt-296">
+      <div class="container">
+        <div class="career-hr__content">
+          <div class="career-hr__left">
+            <div class="career-hr__title-box">
+              <h3 class="career-hr__title">Контакты службы управления песроналом</h3>
+            </div>
+            <ul class="career-hr__list list-reset">
+              <li>
+                <article class="card-career-hr">
+                  <span class="desc">
+                    Отправляй резюме
+                  </span>
+                  <a href="mailto:info@nectech.pro" class="link mail">info@nectech.pro</a>
+                </article>
+              </li>
+              <li>
+                <article class="card-career-hr">
+                  <span class="desc">
+                    Звони по телефону
+                  </span>
+                  <a href="tel:+7 (812) 448-56-98" class="link">+7 (812) 448-56-98</a>
+                </article>
+              </li>
+            </ul>
+          </div>
+          <div class="career-hr__right">
+            <div class="career-hr__desc">
+              <p>
+                Смотри все вакансии и откликайся на предложения в сервисе hh.ru
+              </p>
+            </div>
+            <a href="#" class="link-open-hh">
+              <span class="text">Открыть на hh.ru</span>
+              <span class="svg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="7" height="7" viewBox="0 0 7 7" fill="none">
+                  <path d="M0.177298 5.83257C-0.0570162 6.06689 -0.0570161 6.44679 0.177298 6.6811C0.411613 6.91541 0.791512 6.91541 1.02583 6.6811L0.601562 6.25684L0.177298 5.83257ZM6.85842 0.599981C6.85842 0.26861 6.58979 -1.93791e-05 6.25842 -1.90809e-05L0.858415 -1.84234e-05C0.527044 -1.80304e-05 0.258416 0.268611 0.258415 0.599982C0.258416 0.931353 0.527045 1.19998 0.858416 1.19998L5.65842 1.19998L5.65842 5.99998C5.65842 6.33135 5.92705 6.59998 6.25842 6.59998C6.58979 6.59998 6.85842 6.33135 6.85842 5.99998L6.85842 0.599981ZM0.601562 6.25684L1.02583 6.6811L6.68268 1.02424L6.25842 0.599981L5.83415 0.175717L0.177298 5.83257L0.601562 6.25684Z" fill="currentColor"/>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="footer mt-148">
+  <div class="container">
+    <div class="footer__wrapper">
+      <div class="footer__top">
+        <a href="/" class="logo-footer">
+  <img src="img/logo/logo-footer.svg" alt="logo">
+</a>
+        <ul class="footer__nav list-reset">
+          <li>
+            <a href="#" class="link-nav">
+              <span class="text">О компании</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="link-nav">
+              <span class="text">Разработки</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="link-nav">
+              <span class="text">Дизайн-центр</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="link-nav">
+              <span class="text">Технологии</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="link-nav">
+              <span class="text">Карьера</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="link-nav">
+              <span class="text">Пресс-центр</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="link-nav">
+              <span class="text">Контакты</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer__bottom">
+        <div class="contacts-line">
+          <div class="box-info">
+            <span class="name">Адрес:</span>
+            <span class="text">г. Санкт-Петербург, ул. Шателена, д. 26, лит. А</span>
+          </div>
+          <div class="box-info">
+            <span class="name">Телефон:</span>
+            <a href="tel:+7 (812) 448-56-98" class="phone">+7 (812) 448-56-98</a>
+          </div>
+          <div class="box-info">
+            <span class="name">Эл. адрес:</span>
+            <a href="mailto:info@nectech.pro" class="mailto">info@nectech.pro</a>
+          </div>
+        </div>
+        <div class="network-line">
+          <span class="name">Мы в соц. сетях</span>
+          <ul class="network-list list-reset">
+            <li>
+              <a href="#" target="_blank" class="link-network">
+                <span class="text">Телеграм НЭК.ТЕХ</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" target="_blank" class="link-network">
+                <span class="text">Телеграм НЭК</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" target="_blank" class="link-network">
+                <span class="text">Вконтакте</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" target="_blank" class="link-network">
+                <span class="text">Дзен</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" target="_blank" class="link-network">
+                <span class="text">Хабр</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="ending-line">
+          <div class="ending-line__group">
+            <p><span>© 2026</span>Все права защищены</p>
+            <a href="#">Политика обработки персональных данных</a>
+          </div>
+          <a class="link-x2" href="https://x2digital.ru/">
+            <span class="text">Разработка сайта</span>
+            <img src="img/x2/x2.svg" alt="x2">
+          </a>
+        </div>
+      </div>
+      <div class="footer-bg"></div>
+    </div>
+    <span class="cue">
+      Энергия<br>
+      общей<br>
+      цели<br>
+    </span>
+  </div>
+</footer>
+
+<div class="modal" id="viewer-video">
+  <div class="modal__body">
+    <button class="viewer-video__close modal__close btn-reset js-close-modal">
+      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 13 13" fill="none">
+        <path d="M0.601562 0.599976L12.2682 12.2666M0.601562 12.2666L12.2682 0.599976" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+    <div class="viewer-video__window js-box-video-iframe">
+      <iframe src="" width="100%" height="100%" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock;" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="success-message">
+  <div class="modal__body">
+    <button class="success-message__close modal__close btn-reset js-close-modal">
+      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 13 13" fill="none">
+        <path d="M0.601562 0.599976L12.2682 12.2666M0.601562 12.2666L12.2682 0.599976" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+    <div class="success-message__window">
+      <h3 class="success-message__title">
+        Спасибо за ваше сообщение!
+      </h3>
+      <p class="success-message__text">
+        Мы получили ваше сообщение и свяжемся с вами в ближайшее время.
+      </p>
+    </div>
+  </div>
+</div>
+  <div class="cookie">
+  <div class="container cookie__container">
+    <div class="cookie__window">
+      <div class="cookie__message">
+        <p class="desc">
+          Оставаясь на сайте вы соглашаетесь с <a href="#">Политикой обработки персональных</a> данных и с использованием cookie.
+        </p>
+      </div>
+      <div class="cookie__box-btn">
+        <button class="cookie__btn btn-reset">
+          <span class="text">Понятно</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+
+</html>

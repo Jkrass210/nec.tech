@@ -1,0 +1,85 @@
+.banner-info {
+  display: flex;
+  padding: 36px;
+  align-items: center;
+  border-radius: 24px;
+  background-color: var(--black-light, #191919);
+  @media (max-width: 1200px) {
+    padding: 28px;
+  }
+  @media (max-width: 1000px) {
+    padding: 20px;
+    flex-direction: column;
+  }
+  &__top {
+    width: calc(530 / 1292 * 100%);
+    padding: 76px 75px 0 0;
+    color: #FFF;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 120%;
+    border-right: 1px solid var(--gray-200, #646464);
+    background-image: url('../img/banner-info/logo.svg');
+    background-repeat: no-repeat;
+    background-position: left top;
+    background-size: 56px 56px;
+    @media (max-width: 1200px) {
+      width: calc(460 / 920 * 100%);
+    }
+    @media (max-width: 1000px) {
+      width: 100%;
+      border-right: none;
+      font-size: 15px;
+      padding: 68px 0 24px 0;
+      background-size: 52px 52px;
+      position: relative;
+      &::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 100%;
+        width: 50%;
+        height: 1px;
+        background-color: var(--gray-200, #646464);
+      }
+    }
+    a {
+      color: var(--green, #00CB62);
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 120%;
+      text-decoration-line: underline;
+      text-decoration-style: solid;
+      text-decoration-skip-ink: none;
+      text-decoration-thickness: auto;
+      text-underline-offset: auto;
+      text-underline-position: from-font;
+      @media (min-width: 1001px) {
+        &:focus-visible, &:hover {
+          color: var(--green-hover, #009E4A);
+        }
+      }
+      @media (max-width: 1000px) {
+        font-size: 15px;
+      }
+    }
+  }
+  &__bottom {
+    flex: 1;
+    color: #FFF;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 120%;
+    padding: 0 0 0 76px;
+    @media (max-width: 1200px) {
+      font-size: 18px;
+    }
+    @media (max-width: 1000px) {
+      padding: 24px 0 0 0;
+      font-size: 16px;
+    }
+  }
+}

@@ -1,0 +1,48 @@
+.page-dev {
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    @media (max-width: 1200px) {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    @media (max-width: 1000px) {
+      grid-template-columns: repeat(1, 1fr);
+      width: 450px;
+      max-width: 100%;
+      margin: 0 auto;
+    }
+
+    > li {
+      position: relative;
+      z-index: 1;
+
+      @media (min-width: 1201px) {
+        &:has(.card-dev__link:hover),
+        &:has(.card-dev__link:focus-visible) {
+          z-index: 2;
+        }
+      }
+    }
+  }
+  .card-dev {
+    color: var(--white, #FFF);
+    background-color: var(--gray-700, #1D1D1D);
+
+    &__title {
+      color: var(--white, #FFF);
+    }
+    &__desc {
+      color: var(--white, #FFF);
+    }
+    &__hover {
+      border-color: var(--gray-500, #232323);
+      background-image: none;
+      background-color: var(--gray-500, #232323);
+      &::after {
+        display: none;
+      }
+    }
+  }
+}

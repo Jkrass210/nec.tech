@@ -1,0 +1,110 @@
+.career-hr {
+  &__content {
+    display: flex;
+    position: relative;
+    @media (max-width: 1000px) {
+      flex-direction: column;
+    }
+    &::before {
+      pointer-events: none;
+      content: '';
+      position: absolute;
+      z-index: -1;
+      width: 730px;
+      height: 532px;
+      left: -139px;
+      top: -148px;
+      flex-shrink: 0;
+      background-image: url('../img/career-hr/bg.svg');
+      background-repeat: no-repeat;
+      background-size: contain;
+      background-position: center;
+      @media (max-width: 1200px) {
+        width: 849px;
+        height: 533px;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+      }
+      @media (max-width: 1000px) {
+        display: none;
+      }
+    }
+  }
+  &__left {
+    width: calc(822 / 1364 * 100%);
+    padding: 56px 110px;
+    background-color: var(--white, #FFF);
+    border-radius: 24px;
+    @media (max-width: 1200px) {
+      padding: 44px 52px;
+      width: calc(568 / 976 * 100%);
+    }
+    @media (max-width: 1000px) {
+      padding: 24px;
+      width: 100%;
+    }
+  }
+  &__right {
+    flex: 1;
+    padding: 32px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    justify-content: space-between;
+    border-radius: 24px;
+    background-color: var(--green, #00CB62);
+    @media (max-width: 1000px) {
+      padding: 24px;
+      gap: 24px;
+    }
+  }
+  &__title-box {
+    margin-bottom: 28px;
+    @media (max-width: 1000px) {
+      margin-bottom: 24px;
+    }
+  }
+  &__title {
+    color: var(--black, #141414);
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    @media (max-width: 1200px) {
+      font-size: 24px;
+    }
+    @media (max-width: 1000px) {
+      font-size: 20px;
+    }
+  }
+  &__list {
+    display: flex;
+    gap: 24px;
+    @media (max-width: 1200px) {
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+    @media (max-width: 1000px) {
+      gap: 12px;
+      flex-direction: column;
+    }
+    li {
+      flex: 1;
+    }
+  }
+  &__desc {
+    color: var(--white, #FFF);
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 125%;
+    @media (max-width: 1200px) {
+      font-size: 22px;
+    }
+    @media (max-width: 1000px) {
+      font-size: 20px;
+    }
+  }
+}
